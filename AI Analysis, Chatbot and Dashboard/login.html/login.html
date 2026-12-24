@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentLens - Login</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+    <section style="max-width:450px; margin:80px auto; text-align:center;">
+        <h1>TalentLens</h1>
+        <h2>Welcome Back!</h2>
+        <p>Login to your TalentLens account</p>
+
+        <form id="loginForm">
+            <p>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+            </p>
+
+            <p>
+                <input type="password" id="password"
+                       placeholder="Enter your password" required>
+            </p>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p>Don't have an account?
+            <a href="register.html">Register here</a>
+        </p>
+        <p><a href="index.html">Back to Home</a></p>
+    </section>
+
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Demo login successful!");
+            window.location.href = "dashboard.html";
+        });
+    </script>
+
+</body>
+</html>
